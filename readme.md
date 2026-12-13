@@ -1,3 +1,5 @@
+
+
 # 2026 50.002 1D Project: Survivor
 
 ---
@@ -14,6 +16,8 @@ The game heavily focuses on **resource management under pressure** and fast refl
 * **Resource Pickups:** To replenish stock, players must move to collect green ammo pickups scattered on the map, which grant **4 ammo** each. 
 * **Dynamic Ammo Reminder:** To help the player during intense combat, the player's avatar (a blue pixel) slowly turns white as their ammunition approaches 0, warning them to find a pickup without looking away from the grid.
 * **Difficulty Scaling:** To cater to all skill levels, the game features **Easy, Medium, and Hard** difficulties, which dynamically change the enemy spawn and movement rates.
+
+https://github.com/user-attachments/assets/08f1df09-9d73-4e98-bd4c-b99b4df94528
 
 ### Weapon Loadouts:
 Players can choose between three unique weapons before starting the game, each featuring custom movement and attack profiles:
